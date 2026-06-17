@@ -6,4 +6,5 @@
     <string name="server_ip_label">IP del servidor (WiFi):</string>
     <string name="server_ip_hint">192.168.1.100</string>
     <string name="result_desc">Imagen capturada con detecciones</string>
+    <string name="no_connection">● Sin conexión</string>
 </resources>
